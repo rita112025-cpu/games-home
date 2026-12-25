@@ -86,7 +86,7 @@ nav{position:sticky;top:0;z-index:80;background:rgba(0,0,0,.88);backdrop-filter:
 
 /* ticker */
 .ticker{margin-top:38px;border-block:1px solid var(--line);overflow:hidden;padding:12px 0;background:var(--panel)}
-.ticker-track{display:flex;gap:44px;width:max-content;animation:tick 26s linear infinite;font-family:var(--display);text-transform:uppercase;font-size:1.05rem;letter-spacing:.04em;white-space:nowrap}
+.ticker-track{display:flex;gap:44px;width:max-content;animation:tick 38s linear infinite;font-family:var(--display);text-transform:uppercase;font-size:1.05rem;letter-spacing:.04em;white-space:nowrap}
 .ticker-track span:nth-child(3n){color:var(--yellow)} .ticker-track span:nth-child(3n+1){color:var(--red)} .ticker-track span:nth-child(3n+2){color:var(--blue)}
 @keyframes tick{to{transform:translateX(-50%)}}
 
@@ -112,6 +112,9 @@ section{padding:76px 0 8px}
 .g-tetris::before{background:linear-gradient(90deg,rgba(255,42,31,.75) 0 25%,transparent 25%),linear-gradient(90deg,transparent 25%,rgba(255,230,0,.75) 25% 50%,transparent 50%),linear-gradient(90deg,transparent 50%,rgba(30,123,255,.8) 50% 75%,transparent 75%),linear-gradient(90deg,transparent 75%,rgba(255,255,255,.55) 75%),#0b0b0d;background-size:100% 34%,100% 58%,100% 44%,100% 70%;background-position:0 100%,0 100%,0 100%,0 100%;background-repeat:no-repeat}
 .g-jigsaw::before{background:radial-gradient(circle at 30% 35%,rgba(30,123,255,.55),transparent 40%),radial-gradient(circle at 72% 68%,rgba(255,230,0,.35),transparent 38%),repeating-linear-gradient(0deg,transparent 0 44px,rgba(255,255,255,.14) 44px 46px),repeating-linear-gradient(90deg,transparent 0 44px,rgba(255,255,255,.14) 44px 46px),#0a0d12}
 .g-bingo::before{background:radial-gradient(circle,rgba(255,42,31,.8) 0 17%,transparent 18%),radial-gradient(circle at 78% 30%,rgba(255,230,0,.65) 0 13%,transparent 14%),radial-gradient(circle at 24% 76%,rgba(30,123,255,.7) 0 14%,transparent 15%),repeating-linear-gradient(0deg,transparent 0 40px,rgba(255,255,255,.1) 40px 41px),repeating-linear-gradient(90deg,transparent 0 40px,rgba(255,255,255,.1) 40px 41px),#0d0a0a}
+.g-tile::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 320 180' preserveAspectRatio='xMidYMid slice'%3E%3Cdefs%3E%3Cpattern id='t' width='40' height='40' patternUnits='userSpaceOnUse'%3E%3Cpath fill='%234a160d' d='M0 0h40v40H0z'/%3E%3Crect x='1.5' y='1.5' width='37' height='37' rx='2' fill='%23f0dfb8'/%3E%3Cpath fill='%231d7a6e' d='M2 2h11A11 11 0 0 1 2 13zM38 2v11A11 11 0 0 1 27 2zM2 38V27a11 11 0 0 1 11 11zM38 38H27a11 11 0 0 1 11-11z'/%3E%3Cg fill='%23e5482f'%3E%3Cellipse cx='20' cy='12' rx='4.6' ry='7'/%3E%3Cellipse cx='20' cy='28' rx='4.6' ry='7'/%3E%3Cellipse cx='12' cy='20' rx='7' ry='4.6'/%3E%3Cellipse cx='28' cy='20' rx='7' ry='4.6'/%3E%3C/g%3E%3Ccircle cx='20' cy='20' r='4.4' fill='%23ffc53d'/%3E%3C/pattern%3E%3CradialGradient id='m' cx='.35' cy='.3' r='.8'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.35' stop-color='%239fe3f5'/%3E%3Cstop offset='1' stop-color='%231e7bff'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath fill='%230d4644' d='M0 0h320v180H0z'/%3E%3Cpath fill='url(%23t)' d='M120 0h200v40H120zM0 40h160v40H0zM240 40h80v40h-80z'/%3E%3Cpath d='M204 142L182 88' stroke='%239fe3f5' stroke-width='5' stroke-linecap='round' stroke-dasharray='1 10' opacity='.75'/%3E%3Ccircle cx='178' cy='72' r='10' fill='url(%23m)'/%3E%3Cpath fill='%237a4420' d='M182 157h8l-4 17h-8zM274 157h-8l4 17h8z'/%3E%3Crect x='168' y='148' width='120' height='11' rx='3' fill='%23d99a55'/%3E%3Cpath fill='%23f3c387' d='M171 149h114v3H171z'/%3E%3C/svg%3E") center/cover no-repeat}
+.g-tide::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 320 180' preserveAspectRatio='xMidYMid slice'%3E%3Cdefs%3E%3ClinearGradient id='s' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23061d2b'/%3E%3Cstop offset='1' stop-color='%231b6d78'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23s)' d='M0 0h320v180H0z'/%3E%3Cg fill='%23e4f2ea'%3E%3Ccircle cx='150' cy='38' r='20'/%3E%3Ccircle cx='196' cy='22' r='1.2'/%3E%3Ccircle cx='108' cy='62' r='1.2'/%3E%3Ccircle cx='288' cy='30' r='1.4'/%3E%3Ccircle cx='214' cy='50' r='1'/%3E%3Ccircle cx='20' cy='70' r='1.2'/%3E%3C/g%3E%3Cpath fill='%230a343b' d='M0 118h320v62H0z'/%3E%3Cpath d='M136 124h28M130 132h40M138 140h24M126 150h46' stroke='%23e4f2ea' stroke-width='2.4' stroke-linecap='round' opacity='.55'/%3E%3Cpath d='M218 112v34M240 112v34M270 112v34M292 112v34' stroke='%23051a20' stroke-width='5'/%3E%3Cpath fill='%23051a20' d='M206 108h98v7h-98z'/%3E%3Cpath fill='%2324474c' d='M214 70h82v39h-82z'/%3E%3Cpath fill='%230b2329' d='M206 72l16-24h66l16 24z'/%3E%3Cpath fill='%230b2329' d='M272 36h9v16h-9z'/%3E%3Cpath fill='%23ffd35c' d='M224 80h22v18h-22zM276 80h12v18h-12z'/%3E%3Cpath d='M235 80v18M224 89h22' stroke='%2324474c' stroke-width='2'/%3E%3Cpath fill='%230b2329' d='M254 80h15v29h-15z'/%3E%3Cpath fill='%23d9341f' d='M196 90a7 7 0 0 1 14 0v18h-14z'/%3E%3Cpath fill='%23fff' d='M199 92h8v2.4h-8z'/%3E%3Cpath d='M218 156q9-6 18 0t18 0 18 0 18 0 18 0 18 0M176 168q9-6 18 0t18 0 18 0 18 0 18 0 18 0 18 0 18 0' fill='none' stroke='%23a9d0c6' stroke-width='2.2' stroke-linecap='round' opacity='.7'/%3E%3Cpath d='M226 122h18M224 130h22M228 138h14' stroke='%23ffd35c' stroke-width='2.4' stroke-linecap='round' opacity='.7'/%3E%3C/svg%3E") center/cover no-repeat}
+.g-suitcat::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 320 180' preserveAspectRatio='xMidYMid slice'%3E%3Cdefs%3E%3ClinearGradient id='s' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23e8633f'/%3E%3Cstop offset='1' stop-color='%23ffc27a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23s)' d='M0 0h320v180H0z'/%3E%3Ccircle cx='118' cy='84' r='30' fill='%23ffe9b0'/%3E%3Cpath fill='%239c4a4f' d='M0 78h22V58h20v26h16V66h24v30h22V80h18v22h34V74h18v28h146V64h-22v20h-18V52h-24v50H0z'/%3E%3Cpath fill='%233d5a80' d='M0 102h320v78H0z'/%3E%3Cpath d='M92 112h52M100 121h38M88 131h58' stroke='%23ffe0a0' stroke-width='2.6' stroke-linecap='round' opacity='.75'/%3E%3Cpath fill='%2315151d' d='M160 180c0-34 18-52 40-56h36c22 4 40 22 40 56z'/%3E%3Cpath fill='%23fff' d='M203 122h30l-15 34z'/%3E%3Cpath fill='%23d8371f' d='M213 126h10l-2 8 6 24-9 11-9-11 6-24z'/%3E%3Cpath d='M203 122l15 36 15-36' fill='none' stroke='%233a3a48' stroke-width='3'/%3E%3Cpath fill='%23cdccd1' d='M176 72l2-44 26 18h28l26-18 2 44c4 34-14 56-42 56s-46-22-42-56z'/%3E%3Cpath fill='%23e9a5a0' d='M184 40l13 10-12 9zM252 40l-13 10 12 9z'/%3E%3Cpath d='M218 47v14M208 49l2 11M228 49l-2 11M177 92l12 2M178 102l12-1M259 92l-12 2M258 102l-12-1' stroke='%2341424e' stroke-width='4' stroke-linecap='round'/%3E%3Cpath fill='%2315151d' d='M180 69h76v6l-4 1c-1 13-7 18-16 18s-14-6-15-15h-6c-1 9-6 15-15 15s-15-5-16-18l-4-1z'/%3E%3Cpath d='M190 77l7-4M228 77l7-4' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' opacity='.8'/%3E%3Cpath fill='%23fff' d='M218 98c12 0 18 5 18 11s-8 11-18 11-18-5-18-11 6-11 18-11z'/%3E%3Cpath fill='%23d9807c' d='M213 99h10l-5 6z'/%3E%3Cpath d='M218 105v3q-4 6-9 2M218 108q4 6 9 2' fill='none' stroke='%2341424e' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/cover no-repeat}
 .game-word{position:absolute;left:14px;bottom:12px;z-index:2;font-family:var(--display);font-size:clamp(1.5rem,2.6vw,2.2rem);line-height:.95;text-transform:uppercase;text-shadow:0 3px 14px rgba(0,0,0,.85);max-width:11ch}
 .game-word i{font-style:normal;color:var(--yellow)}
 .game-play{position:absolute;right:10px;top:10px;z-index:2;background:var(--red);color:#fff;border-radius:6px;padding:5px 10px;font-family:var(--mono);font-size:.64rem;font-weight:700;letter-spacing:.1em;opacity:0;transform:translateY(-4px);transition:.25s}
@@ -157,6 +160,8 @@ footer{margin-top:84px;border-top:1px solid var(--line);padding:36px 0 48px;colo
 .stage .play-btn{z-index:3}
 .stage:hover .play-btn{transform:translate(-50%,-50%) scale(1.08)}
 .hero .stage .stage-row:last-child{position:relative;z-index:4}
+/* 8 cards leave one alone in the last row on tablets: let it fill the row, like the first card */
+@media(min-width:561px) and (max-width:1020px){.game:last-child{grid-column:span 2}}
 </style>
 </head>
 <body>
@@ -178,7 +183,7 @@ footer{margin-top:84px;border-top:1px solid var(--line);padding:36px 0 48px;colo
         <h1>Games I <em>made.</em> <span class="yl">Just play.</span></h1>
         <p class="hero-sub">這裡是我自己做的瀏覽器遊戲。不用下載、不用安裝，點任一張卡片，直接在新分頁開玩。</p>
       </div>
-      <div class="stats"><div><b>5</b><span>Games</span></div><div><b>0</b><span>Downloads</span></div></div>
+      <div class="stats"><div><b>8</b><span>Games</span></div><div><b>0</b><span>Downloads</span></div></div>
     </div>
 
     <a class="stage" href="https://rita112025-cpu.github.io/VOID-PROTOCOL/" target="_blank" rel="noopener" aria-label="在新分頁玩 VOID-PROTOCOL">
@@ -209,7 +214,7 @@ footer{margin-top:84px;border-top:1px solid var(--line);padding:36px 0 48px;colo
   <div class="wrap">
     <div class="sec-head">
       <div><span class="sec-tag">01 — Games／遊戲</span><h2>Play my games</h2></div>
-      <p>五款我自己做的瀏覽器遊戲，不用下載、不用安裝。點任一張卡片，直接在新分頁開玩。</p>
+      <p>八款我自己做的瀏覽器遊戲，不用下載、不用安裝。點任一張卡片，直接在新分頁開玩。</p>
     </div>
     <div class="games-grid">
       <a class="game wide" href="https://rita112025-cpu.github.io/VOID-PROTOCOL/" target="_blank" rel="noopener" aria-label="在新分頁玩 VOID-PROTOCOL">
@@ -242,6 +247,24 @@ footer{margin-top:84px;border-top:1px solid var(--line);padding:36px 0 48px;colo
         <p>賓果遊戲。</p>
         <span class="meta"><span>賓果</span><span class="go">開始玩 ↗</span></span>
       </a>
+      <a class="game" href="https://rita112025-cpu.github.io/tile-breaker/" target="_blank" rel="noopener" aria-label="在新分頁玩 花磚打磚塊">
+        <span class="game-thumb g-tile" style="display:block"><span class="cat">Breakout</span><span class="game-play">▶ PLAY</span><span class="game-word">TILE <i>BREAKER</i></span></span>
+        <h3>花磚打磚塊</h3>
+        <p>用長板凳接住玻璃彈珠，打破老厝牆上的花磚。</p>
+        <span class="meta"><span>打磚塊</span><span class="go">開始玩 ↗</span></span>
+      </a>
+      <a class="game" href="https://rita112025-cpu.github.io/tide-post-office/" target="_blank" rel="noopener" aria-label="在新分頁玩 潮間郵局">
+        <span class="game-thumb g-tide" style="display:block"><span class="cat">Text Adventure</span><span class="game-play">▶ PLAY</span><span class="game-word">TIDE <i>POST OFFICE</i></span></span>
+        <h3>潮間郵局</h3>
+        <p>當一晚代班郵差，趕在漲潮前回來，共八個結局。</p>
+        <span class="meta"><span>文字冒險</span><span class="go">開始玩 ↗</span></span>
+      </a>
+      <a class="game" href="https://rita112025-cpu.github.io/suit-cat/" target="_blank" rel="noopener" aria-label="在新分頁玩 西裝貓養成">
+        <span class="game-thumb g-suitcat" style="display:block"><span class="cat">Virtual Pet</span><span class="game-play">▶ PLAY</span><span class="game-word">SUIT <i>CAT</i></span></span>
+        <h3>西裝貓養成</h3>
+        <p>餵食、換裝，帶穿西裝的貓去衝浪賺小魚幣。</p>
+        <span class="meta"><span>養成遊戲</span><span class="go">開始玩 ↗</span></span>
+      </a>
     </div>
   </div>
 </section>
@@ -256,7 +279,7 @@ footer{margin-top:84px;border-top:1px solid var(--line);padding:36px 0 48px;colo
 </footer>
 
 <script>
-var words=["VOID-PROTOCOL","STAR-WARS-STRIKE","TETRIS","JIGSAW PUZZLE","BINGO","NO DOWNLOAD","JUST PLAY"];
+var words=["VOID-PROTOCOL","STAR-WARS-STRIKE","TETRIS","JIGSAW PUZZLE","BINGO","TILE BREAKER","TIDE POST OFFICE","SUIT CAT","NO DOWNLOAD","JUST PLAY"];
 var t=document.getElementById("ticker");
 t.innerHTML=words.concat(words).map(function(w){return "<span>"+w+"</span>"}).join("");
 var sections=document.querySelectorAll("[data-accent]");
